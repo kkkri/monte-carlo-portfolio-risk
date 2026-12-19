@@ -92,8 +92,4 @@ jupyter notebook portfolio_risk_monte_carlo.ipynb
 ## Tech stack
 Python · NumPy (linear algebra) · pandas · Matplotlib · Seaborn · Jupyter
 
-## Author
-**Karissa Berti Khonglam**, B.Tech + M.Tech (Dual Degree), Computer Science & Engineering, IIT Delhi
-GitHub: [@kkkri](https://github.com/kkkri)
 
-*Built as part of the MScFE 600 Financial Data module at WorldQuant University.*
